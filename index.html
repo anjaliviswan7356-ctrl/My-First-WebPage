@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Array Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            text-align: center;
+            width: 350px;
+        }
+
+        h2 {
+            color: #2575fc;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            background: #f1f1f1;
+            margin: 8px 0;
+            padding: 10px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>JavaScript Array Demonstration</h2>
+    <ul id="fruitList"></ul>
+</div>
+
+<script>
+    let fruits = ["Apple", "Banana", "Cherry", "Date", "Strawberry"];
+
+    let output = "";
+    for(let i = 0; i < fruits.length; i++) {
+        output += "<li>" + fruits[i] + "</li>";
+    }
+
+    document.getElementById("fruitList").innerHTML = output;
+</script>
+
+</body>
+</html>
